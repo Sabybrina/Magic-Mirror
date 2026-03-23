@@ -3,10 +3,10 @@ import HandTrackingService from '../components/HandTrackingService';
 import WidgetDragManager from '../components/WidgetDragManager';
 import notificationImage from '../assets/notification.png';
 
-const DEBUG = false;
-const ONLINE = true;
+const DEBUG = true;
+const ONLINE = false;
 const ONLINE_UUID = 'online-user-default';
-const pi = false;
+const pi = true;
 
 const defaultSettings = {
   enabled: true,
